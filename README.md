@@ -1,9 +1,9 @@
 # 🇦🇪 UAE Tech Internships & Early-Career Opportunities
 
 [![Auto-Sync Tech Listings](https://github.com/Kavyasree-351/UAE-Tech-internship/actions/workflows/auto_sync.yml/badge.svg)](https://github.com/Kavyasree-351/UAE-Tech-internship/actions/workflows/auto_sync.yml)
-![Active Opportunities](https://img.shields.io/badge/Active%20Positions-411-brightgreen)
+![Active Opportunities](https://img.shields.io/badge/Active%20Positions-404-brightgreen)
 ![Target Region](https://img.shields.io/badge/Region-Dubai%20%7C%20Abu%20Dhabi%20%7C%20UAE-blue)
-![Last Synchronized](https://img.shields.io/badge/Last%20Updated-2026-12-03-orange)
+![Last Synchronized](https://img.shields.io/badge/Last%20Updated-2026-12-04-orange)
 
 > **Curated directory of Software Engineering, AI/ML, Data Science, Quantitative Trading, and Associate Product Management (APM) opportunities for university students and fresh graduates (0–2 years) across the United Arab Emirates.**
 
@@ -13,17 +13,17 @@
 
 | Metric | Count | Highlight Disciplines & Levels |
 | :--- | :--- | :--- |
-| **Total Active Opportunities** | **`411`** | Across Dubai, Abu Dhabi, Sharjah & UAE-Remote |
+| **Total Active Opportunities** | **`404`** | Across Dubai, Abu Dhabi, Sharjah & UAE-Remote |
 | 🎓 **Internships** | `63` | Summer, Winter, Off-Cycle, and Co-op placements |
-| 🚀 **Graduate Schemes / Traineeships** | `93` | Structured rotational & graduate cohorts |
-| 💼 **Early Career (0–2 yrs)** | `255` | Junior / Associate entry-level roles |
-| 💻 **Software Engineering** | `131` | Backend, Frontend, Full Stack, Mobile, DevOps, SRE |
-| 🤖 **AI & Data Science** | `206` | Machine Learning, GenAI, Data Analytics |
-| 📱 **Product Management (APM)** | `58` | Associate PM, Technical Product Analyst |
-| 📈 **Quantitative Trading** | `16` | Quant Dev, Algo Trading, Financial Engineering |
+| 🚀 **Graduate Schemes / Traineeships** | `95` | Structured rotational & graduate cohorts |
+| 💼 **Early Career (0–2 yrs)** | `246` | Junior / Associate entry-level roles |
+| 💻 **Software Engineering** | `130` | Backend, Frontend, Full Stack, Mobile, DevOps, SRE |
+| 🤖 **AI & Data Science** | `202` | Machine Learning, GenAI, Data Analytics |
+| 📱 **Product Management (APM)** | `57` | Associate PM, Technical Product Analyst |
+| 📈 **Quantitative Trading** | `15` | Quant Dev, Algo Trading, Financial Engineering |
 
 **Top Hiring Employers in UAE:**  
-`Jobgether`, `TALENTMATE`, `ByteDance`, `Wood`, `Bybit`, `Binance`, `Revolut`, `Siemens Energy`
+`Jobgether`, `TALENTMATE`, `ByteDance`, `Bybit`, `Wood`, `Binance`, `Revolut`, `Siemens Energy`
 
 ---
 
@@ -33,16 +33,16 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **MedTourEasy Bengaluru** | AI Data Analytics Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4489576123) |
 | **MedTourEasy AP** | Data Analysis Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4491848456) |
+| **MedTourEasy Navi Mumbai** | Data Analytics Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4495495453) |
+| **MedTourEasy Mumbai** | Data Analyst Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4486041929) |
+| **Bybit** | Data Warehouse Engineer | `Early Career (0-2 yrs)` | AI & Data | Abu Dhabi, UAE | [Apply ↗](https://job-boards.eu.greenhouse.io/bybit/jobs/5039767101) |
 | **Wood** | Graduate Electrical Engineer - UAE National | `Graduate Program` | Software Engineering | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4489988062) |
 | **Omterra** | Project AI Automation Intern | `Internship` | AI & Data | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4497128674) |
 | **Omterra** | Data Analyst Intern | `Internship` | AI & Data | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4497136412) |
 | **Omterra** | Engineering Apprenticeship Program - UAE National | `Early Career (0-2 yrs)` | Software Engineering | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4497136371) |
-| **MedTourEasy Navi Mumbai** | Data Analytics Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4495495453) |
 | **Radley James** | Quantitative Developer | `Early Career (0-2 yrs)` | Quant | Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4498138935) |
-| **Hunter Bond** | Quant Developer - Up to $300k Base + Bonus | `Early Career (0-2 yrs)` | Quant | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4495484825) |
-| **MedTourEasy Navi Mumbai** | AI Data Analyst Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4494534494) |
 
-👉 **[Browse Full Searchable Directory (411 Roles) in INTERNSHIPS.md →](./INTERNSHIPS.md)**
+👉 **[Browse Full Searchable Directory (404 Roles) in INTERNSHIPS.md →](./INTERNSHIPS.md)**
 
 ---
 
