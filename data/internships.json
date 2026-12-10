@@ -1,20 +1,128 @@
 [
   {
-    "company": "MedTourEasy Navi Mumbai",
-    "title": "Data Analytics Trainee",
-    "category": "Graduate Program",
-    "discipline": "AI & Data",
-    "location": "United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4495495453",
-    "date_posted": "2026-12-09"
-  },
-  {
     "company": "MedTourEasy AP",
     "title": "Data Analysis Trainee",
     "category": "Graduate Program",
     "discipline": "AI & Data",
     "location": "United Arab Emirates",
     "url": "https://www.linkedin.com/jobs/view/4491848456",
+    "date_posted": "2026-12-10"
+  },
+  {
+    "company": "MedTourEasy Chennai",
+    "title": "Data Analyst Trainee",
+    "category": "Graduate Program",
+    "discipline": "AI & Data",
+    "location": "United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4497909874",
+    "date_posted": "2026-12-10"
+  },
+  {
+    "company": "MedTourEasy Bengaluru",
+    "title": "Data Analyst Trainee",
+    "category": "Graduate Program",
+    "discipline": "AI & Data",
+    "location": "United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4483057739",
+    "date_posted": "2026-12-10"
+  },
+  {
+    "company": "MedTourEasy Delhi",
+    "title": "Data Analyst Trainee",
+    "category": "Graduate Program",
+    "discipline": "AI & Data",
+    "location": "United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4484554761",
+    "date_posted": "2026-12-10"
+  },
+  {
+    "company": "Emirates NBD",
+    "title": "Software Engineer- Graduate Trainee ( UAE Nationals)",
+    "category": "Graduate Program",
+    "discipline": "AI & Data",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4484181260",
+    "date_posted": "2026-12-10"
+  },
+  {
+    "company": "AA HEAVY EQUIP",
+    "title": "Junior Software Developer (Fresher) – Supabase & SQL",
+    "category": "Early Career (0-2 yrs)",
+    "discipline": "Software Engineering",
+    "location": "Sharjah, Sharjah Emirate, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4498704102",
+    "date_posted": "2026-12-10"
+  },
+  {
+    "company": "MedTourEasy Hyderabad",
+    "title": "Data Analyst Trainee",
+    "category": "Graduate Program",
+    "discipline": "AI & Data",
+    "location": "United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4497525854",
+    "date_posted": "2026-12-10"
+  },
+  {
+    "company": "MedTourEasy Bengaluru",
+    "title": "Data Analysis Trainee",
+    "category": "Graduate Program",
+    "discipline": "AI & Data",
+    "location": "United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4500860025",
+    "date_posted": "2026-12-10"
+  },
+  {
+    "company": "MedTourEasy Gurugram",
+    "title": "Data Analyst Trainee",
+    "category": "Graduate Program",
+    "discipline": "AI & Data",
+    "location": "United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4498732928",
+    "date_posted": "2026-12-10"
+  },
+  {
+    "company": "GHD",
+    "title": "Graduate Mechanical Engineer",
+    "category": "Graduate Program",
+    "discipline": "Software Engineering",
+    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4499715317",
+    "date_posted": "2026-12-10"
+  },
+  {
+    "company": "Hire Rightt - Executive Search & HR Advisory",
+    "title": "Chemical Engineer [ UAEN Talent Pool ]",
+    "category": "Early Career (0-2 yrs)",
+    "discipline": "Software Engineering",
+    "location": "Abu Dhabi Emirate, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4498389268",
+    "date_posted": "2026-12-10"
+  },
+  {
+    "company": "Jobgether",
+    "title": "PHP Developer",
+    "category": "Early Career (0-2 yrs)",
+    "discipline": "Software Engineering",
+    "location": "United Arab Emirates",
+    "url": "https://jobs.lever.co/jobgether/41852f11-8a1e-4e5a-9c1d-8bc6068d33d5",
+    "date_posted": "2026-12-10"
+  },
+  {
+    "company": "Bybit",
+    "title": "Regional Product Manager",
+    "category": "Early Career (0-2 yrs)",
+    "discipline": "Product Management (APM)",
+    "location": "Abu Dhabi, UAE; Kuala Lumpur, Malaysia",
+    "url": "https://job-boards.eu.greenhouse.io/bybit/jobs/5073125101",
+    "date_posted": "2026-12-10"
+  },
+  {
+    "company": "MedTourEasy Navi Mumbai",
+    "title": "Data Analytics Trainee",
+    "category": "Graduate Program",
+    "discipline": "AI & Data",
+    "location": "United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4495495453",
     "date_posted": "2026-12-09"
   },
   {
@@ -42,15 +150,6 @@
     "discipline": "Product Management (APM)",
     "location": "Dubai, United Arab Emirates",
     "url": "https://www.linkedin.com/jobs/view/4497944199",
-    "date_posted": "2026-12-09"
-  },
-  {
-    "company": "MedTourEasy Chennai",
-    "title": "Data Analyst Trainee",
-    "category": "Graduate Program",
-    "discipline": "AI & Data",
-    "location": "United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4497909874",
     "date_posted": "2026-12-09"
   },
   {
@@ -126,13 +225,49 @@
     "date_posted": "2026-12-09"
   },
   {
-    "company": "MedTourEasy Bengaluru",
-    "title": "Data Analyst Trainee",
-    "category": "Graduate Program",
+    "company": "Amazon Web Services (AWS)",
+    "title": "Data Center Infra Engineer - 2027 Internship",
+    "category": "Internship",
     "discipline": "AI & Data",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4479056964",
+    "date_posted": "2026-12-09"
+  },
+  {
+    "company": "Amazon Web Services (AWS)",
+    "title": "Data Center Technician - 2027 Internship",
+    "category": "Internship",
+    "discipline": "AI & Data",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4477830845",
+    "date_posted": "2026-12-09"
+  },
+  {
+    "company": "Revolut",
+    "title": "Graduate Programme 2027: Software Engineer (Android)",
+    "category": "Graduate Program",
+    "discipline": "Software Engineering",
     "location": "United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4483057739",
-    "date_posted": "2026-12-08"
+    "url": "https://www.linkedin.com/jobs/view/4419092671",
+    "date_posted": "2026-12-09"
+  },
+  {
+    "company": "Geotab",
+    "title": "Software Developer",
+    "category": "Early Career (0-2 yrs)",
+    "discipline": "Software Engineering",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4475340211",
+    "date_posted": "2026-12-09"
+  },
+  {
+    "company": "ByteDance",
+    "title": "AI Agent Engineering Project Intern (Corporate Service System - Procurement) - 2026 Start（BS/MS）",
+    "category": "Internship",
+    "discipline": "AI & Data",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4475052625",
+    "date_posted": "2026-12-09"
   },
   {
     "company": "Bybit",
@@ -270,21 +405,48 @@
     "date_posted": "2026-12-08"
   },
   {
+    "company": "DV Trading LLC",
+    "title": "Quantitative Researcher",
+    "category": "Early Career (0-2 yrs)",
+    "discipline": "Quant",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4446929352",
+    "date_posted": "2026-12-08"
+  },
+  {
+    "company": "Hiire.co",
+    "title": "AI Engineer LLMs, Quantitative Research & Financial Markets",
+    "category": "Early Career (0-2 yrs)",
+    "discipline": "AI & Data",
+    "location": "Dubai, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4498671980",
+    "date_posted": "2026-12-08"
+  },
+  {
+    "company": "NMDC Dredging & Marine",
+    "title": "Fresh Graduate - Coastal Engineer",
+    "category": "Graduate Program",
+    "discipline": "Software Engineering",
+    "location": "Abu Dhabi Emirate, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4496876545",
+    "date_posted": "2026-12-08"
+  },
+  {
+    "company": "Antonoil IFMS",
+    "title": "Graduate Design Engineer (Oil & Gas)-Campus Recruitment",
+    "category": "Graduate Program",
+    "discipline": "Software Engineering",
+    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4496832518",
+    "date_posted": "2026-12-08"
+  },
+  {
     "company": "MedTourEasy Jaipur",
     "title": "Data Analytics Trainee",
     "category": "Graduate Program",
     "discipline": "AI & Data",
     "location": "United Arab Emirates",
     "url": "https://www.linkedin.com/jobs/view/4484538597",
-    "date_posted": "2026-12-07"
-  },
-  {
-    "company": "MedTourEasy Delhi",
-    "title": "Data Analyst Trainee",
-    "category": "Graduate Program",
-    "discipline": "AI & Data",
-    "location": "United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4484554761",
     "date_posted": "2026-12-07"
   },
   {
@@ -1665,15 +1827,6 @@
     "date_posted": "2026-11-24"
   },
   {
-    "company": "Amazon Web Services (AWS)",
-    "title": "Data Center Infra Engineer - 2027 Internship",
-    "category": "Internship",
-    "discipline": "AI & Data",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4479056964",
-    "date_posted": "2026-11-24"
-  },
-  {
     "company": "Revolut",
     "title": "Internship Programme 2027: Information Security Engineer (Appsec)",
     "category": "Internship",
@@ -1932,15 +2085,6 @@
     "discipline": "AI & Data",
     "location": "United Arab Emirates",
     "url": "https://www.linkedin.com/jobs/view/4493500126",
-    "date_posted": "2026-11-22"
-  },
-  {
-    "company": "Amazon Web Services (AWS)",
-    "title": "Data Center Technician - 2027 Internship",
-    "category": "Internship",
-    "discipline": "AI & Data",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4477830845",
     "date_posted": "2026-11-22"
   },
   {
@@ -2232,15 +2376,6 @@
     "date_posted": "2026-11-19"
   },
   {
-    "company": "Emirates NBD",
-    "title": "Software Engineer- Graduate Trainee ( UAE Nationals)",
-    "category": "Graduate Program",
-    "discipline": "AI & Data",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4484181260",
-    "date_posted": "2026-11-19"
-  },
-  {
     "company": "Rejlers",
     "title": "Trainee Engineer (Emirati Hiring)",
     "category": "Graduate Program",
@@ -2508,15 +2643,6 @@
     "discipline": "AI & Data",
     "location": "Dubai, Dubai, United Arab Emirates",
     "url": "https://www.linkedin.com/jobs/view/4484050652",
-    "date_posted": "2026-11-17"
-  },
-  {
-    "company": "Revolut",
-    "title": "Graduate Programme 2027: Software Engineer (Android)",
-    "category": "Graduate Program",
-    "discipline": "Software Engineering",
-    "location": "United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4419092671",
     "date_posted": "2026-11-17"
   },
   {
@@ -2862,15 +2988,6 @@
     "date_posted": "2026-11-16"
   },
   {
-    "company": "DV Trading LLC",
-    "title": "Quantitative Researcher",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "Quant",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4446929352",
-    "date_posted": "2026-11-16"
-  },
-  {
     "company": "TALENTMATE",
     "title": "Visiting Forward Deployed AI Scientist Internship Middle East - BCG X",
     "category": "Internship",
@@ -2961,15 +3078,6 @@
     "date_posted": "2026-11-15"
   },
   {
-    "company": "Geotab",
-    "title": "Software Developer",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "Software Engineering",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4475340211",
-    "date_posted": "2026-11-15"
-  },
-  {
     "company": "ByteDance",
     "title": "Enterprise Services AI Agent Engineer Graduate (Corporate Service System - Workplace Service) - 2027 Start",
     "category": "Graduate Program",
@@ -2985,15 +3093,6 @@
     "discipline": "Product Management (APM)",
     "location": "Abu Dhabi Emirate, United Arab Emirates",
     "url": "https://www.linkedin.com/jobs/view/4489849820",
-    "date_posted": "2026-11-14"
-  },
-  {
-    "company": "ByteDance",
-    "title": "AI Agent Engineering Project Intern (Corporate Service System - Procurement) - 2026 Start（BS/MS）",
-    "category": "Internship",
-    "discipline": "AI & Data",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4475052625",
     "date_posted": "2026-11-14"
   },
   {
