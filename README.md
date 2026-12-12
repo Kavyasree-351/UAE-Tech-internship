@@ -1,9 +1,9 @@
 # 🇦🇪 UAE Tech Internships & Early-Career Opportunities
 
 [![Auto-Sync Tech Listings](https://github.com/Kavyasree-351/UAE-Tech-internship/actions/workflows/auto_sync.yml/badge.svg)](https://github.com/Kavyasree-351/UAE-Tech-internship/actions/workflows/auto_sync.yml)
-![Active Opportunities](https://img.shields.io/badge/Active%20Positions-384-brightgreen)
+![Active Opportunities](https://img.shields.io/badge/Active%20Positions-374-brightgreen)
 ![Target Region](https://img.shields.io/badge/Region-Dubai%20%7C%20Abu%20Dhabi%20%7C%20UAE-blue)
-![Last Synchronized](https://img.shields.io/badge/Last%20Updated-2026-12-11-orange)
+![Last Synchronized](https://img.shields.io/badge/Last%20Updated-2026-12-12-orange)
 
 > **Curated directory of Software Engineering, AI/ML, Data Science, Quantitative Trading, and Associate Product Management (APM) opportunities for university students and fresh graduates (0–2 years) across the United Arab Emirates.**
 
@@ -13,17 +13,17 @@
 
 | Metric | Count | Highlight Disciplines & Levels |
 | :--- | :--- | :--- |
-| **Total Active Opportunities** | **`384`** | Across Dubai, Abu Dhabi, Sharjah & UAE-Remote |
-| 🎓 **Internships** | `55` | Summer, Winter, Off-Cycle, and Co-op placements |
+| **Total Active Opportunities** | **`374`** | Across Dubai, Abu Dhabi, Sharjah & UAE-Remote |
+| 🎓 **Internships** | `54` | Summer, Winter, Off-Cycle, and Co-op placements |
 | 🚀 **Graduate Schemes / Traineeships** | `98` | Structured rotational & graduate cohorts |
-| 💼 **Early Career (0–2 yrs)** | `231` | Junior / Associate entry-level roles |
-| 💻 **Software Engineering** | `125` | Backend, Frontend, Full Stack, Mobile, DevOps, SRE |
-| 🤖 **AI & Data Science** | `184` | Machine Learning, GenAI, Data Analytics |
+| 💼 **Early Career (0–2 yrs)** | `222` | Junior / Associate entry-level roles |
+| 💻 **Software Engineering** | `123` | Backend, Frontend, Full Stack, Mobile, DevOps, SRE |
+| 🤖 **AI & Data Science** | `177` | Machine Learning, GenAI, Data Analytics |
 | 📱 **Product Management (APM)** | `58` | Associate PM, Technical Product Analyst |
-| 📈 **Quantitative Trading** | `17` | Quant Dev, Algo Trading, Financial Engineering |
+| 📈 **Quantitative Trading** | `16` | Quant Dev, Algo Trading, Financial Engineering |
 
 **Top Hiring Employers in UAE:**  
-`Jobgether`, `TALENTMATE`, `Bybit`, `ByteDance`, `Binance`, `Revolut`, `Wood`, `Deliveryhero`
+`Jobgether`, `TALENTMATE`, `Bybit`, `ByteDance`, `Revolut`, `Binance`, `Wood`, `Deliveryhero`
 
 ---
 
@@ -31,6 +31,7 @@
 
 | Company | Role Title | Category | Discipline | Location | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **MedTourEasy UAE** | Data Analyst Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4499556083) |
 | **MedTourEasy Chennai** | Data Analyst Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4497909874) |
 | **MedTourEasy Bengaluru** | Data Analyst Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4483057739) |
 | **MedTourEasy Gurugram** | Data Analyst Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4498732928) |
@@ -40,9 +41,8 @@
 | **Mdtresy Medical Travel Pvt Ltd** | Data Analyst Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4484188633) |
 | **Crewlia** | Software Engineer, New Grad (Zara) (Remote) | `Early Career (0-2 yrs)` | Software Engineering | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4501303108) |
 | **MedTourEasy Dwarka** | Data Analyst Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4500118509) |
-| **Durlston Partners** | Quantitative Developer | `Early Career (0-2 yrs)` | Quant | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4499114765) |
 
-👉 **[Browse Full Searchable Directory (384 Roles) in INTERNSHIPS.md →](./INTERNSHIPS.md)**
+👉 **[Browse Full Searchable Directory (374 Roles) in INTERNSHIPS.md →](./INTERNSHIPS.md)**
 
 ---
 
