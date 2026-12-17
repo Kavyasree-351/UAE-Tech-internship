@@ -1,9 +1,9 @@
 # 🇦🇪 UAE Tech Internships & Early-Career Opportunities
 
 [![Auto-Sync Tech Listings](https://github.com/Kavyasree-351/UAE-Tech-internship/actions/workflows/auto_sync.yml/badge.svg)](https://github.com/Kavyasree-351/UAE-Tech-internship/actions/workflows/auto_sync.yml)
-![Active Opportunities](https://img.shields.io/badge/Active%20Positions-355-brightgreen)
+![Active Opportunities](https://img.shields.io/badge/Active%20Positions-344-brightgreen)
 ![Target Region](https://img.shields.io/badge/Region-Dubai%20%7C%20Abu%20Dhabi%20%7C%20UAE-blue)
-![Last Synchronized](https://img.shields.io/badge/Last%20Updated-2026-12-16-orange)
+![Last Synchronized](https://img.shields.io/badge/Last%20Updated-2026-12-17-orange)
 
 > **Curated directory of Software Engineering, AI/ML, Data Science, Quantitative Trading, and Associate Product Management (APM) opportunities for university students and fresh graduates (0–2 years) across the United Arab Emirates.**
 
@@ -13,17 +13,17 @@
 
 | Metric | Count | Highlight Disciplines & Levels |
 | :--- | :--- | :--- |
-| **Total Active Opportunities** | **`355`** | Across Dubai, Abu Dhabi, Sharjah & UAE-Remote |
-| 🎓 **Internships** | `48` | Summer, Winter, Off-Cycle, and Co-op placements |
-| 🚀 **Graduate Schemes / Traineeships** | `97` | Structured rotational & graduate cohorts |
-| 💼 **Early Career (0–2 yrs)** | `210` | Junior / Associate entry-level roles |
-| 💻 **Software Engineering** | `109` | Backend, Frontend, Full Stack, Mobile, DevOps, SRE |
-| 🤖 **AI & Data Science** | `176` | Machine Learning, GenAI, Data Analytics |
-| 📱 **Product Management (APM)** | `56` | Associate PM, Technical Product Analyst |
-| 📈 **Quantitative Trading** | `14` | Quant Dev, Algo Trading, Financial Engineering |
+| **Total Active Opportunities** | **`344`** | Across Dubai, Abu Dhabi, Sharjah & UAE-Remote |
+| 🎓 **Internships** | `44` | Summer, Winter, Off-Cycle, and Co-op placements |
+| 🚀 **Graduate Schemes / Traineeships** | `91` | Structured rotational & graduate cohorts |
+| 💼 **Early Career (0–2 yrs)** | `209` | Junior / Associate entry-level roles |
+| 💻 **Software Engineering** | `107` | Backend, Frontend, Full Stack, Mobile, DevOps, SRE |
+| 🤖 **AI & Data Science** | `168` | Machine Learning, GenAI, Data Analytics |
+| 📱 **Product Management (APM)** | `54` | Associate PM, Technical Product Analyst |
+| 📈 **Quantitative Trading** | `15` | Quant Dev, Algo Trading, Financial Engineering |
 
 **Top Hiring Employers in UAE:**  
-`Jobgether`, `Bybit`, `TALENTMATE`, `ByteDance`, `Binance`, `Revolut`, `Wood`, `WSP in the Middle East`
+`Jobgether`, `Bybit`, `TALENTMATE`, `Binance`, `ByteDance`, `Revolut`, `Crewlia`, `WSP in the Middle East`
 
 ---
 
@@ -42,7 +42,7 @@
 | **Brevan Howard** | 2027 Summer Internship Program - AI & Quantitative Analyst, Abu Dhabi | `Internship` | AI & Data | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4469922500) |
 | **CFTE - Centre for Finance, Technology and Entrepreneurship** | Artificial Intelligence Intern | `Internship` | AI & Data | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4501148232) |
 
-👉 **[Browse Full Searchable Directory (355 Roles) in INTERNSHIPS.md →](./INTERNSHIPS.md)**
+👉 **[Browse Full Searchable Directory (344 Roles) in INTERNSHIPS.md →](./INTERNSHIPS.md)**
 
 ---
 
