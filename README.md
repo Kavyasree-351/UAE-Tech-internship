@@ -1,7 +1,7 @@
 # 🇦🇪 UAE Tech Internships & Early-Career Opportunities
 
 [![Auto-Sync Tech Listings](https://github.com/Kavyasree-351/UAE-Tech-internship/actions/workflows/auto_sync.yml/badge.svg)](https://github.com/Kavyasree-351/UAE-Tech-internship/actions/workflows/auto_sync.yml)
-![Active Opportunities](https://img.shields.io/badge/Active%20Positions-351-brightgreen)
+![Active Opportunities](https://img.shields.io/badge/Active%20Positions-355-brightgreen)
 ![Target Region](https://img.shields.io/badge/Region-Dubai%20%7C%20Abu%20Dhabi%20%7C%20UAE-blue)
 ![Last Synchronized](https://img.shields.io/badge/Last%20Updated-2026-12-17-orange)
 
@@ -13,17 +13,17 @@
 
 | Metric | Count | Highlight Disciplines & Levels |
 | :--- | :--- | :--- |
-| **Total Active Opportunities** | **`351`** | Across Dubai, Abu Dhabi, Sharjah & UAE-Remote |
-| 🎓 **Internships** | `45` | Summer, Winter, Off-Cycle, and Co-op placements |
+| **Total Active Opportunities** | **`355`** | Across Dubai, Abu Dhabi, Sharjah & UAE-Remote |
+| 🎓 **Internships** | `46` | Summer, Winter, Off-Cycle, and Co-op placements |
 | 🚀 **Graduate Schemes / Traineeships** | `91` | Structured rotational & graduate cohorts |
-| 💼 **Early Career (0–2 yrs)** | `215` | Junior / Associate entry-level roles |
-| 💻 **Software Engineering** | `111` | Backend, Frontend, Full Stack, Mobile, DevOps, SRE |
-| 🤖 **AI & Data Science** | `170` | Machine Learning, GenAI, Data Analytics |
-| 📱 **Product Management (APM)** | `55` | Associate PM, Technical Product Analyst |
-| 📈 **Quantitative Trading** | `15` | Quant Dev, Algo Trading, Financial Engineering |
+| 💼 **Early Career (0–2 yrs)** | `218` | Junior / Associate entry-level roles |
+| 💻 **Software Engineering** | `112` | Backend, Frontend, Full Stack, Mobile, DevOps, SRE |
+| 🤖 **AI & Data Science** | `171` | Machine Learning, GenAI, Data Analytics |
+| 📱 **Product Management (APM)** | `56` | Associate PM, Technical Product Analyst |
+| 📈 **Quantitative Trading** | `16` | Quant Dev, Algo Trading, Financial Engineering |
 
 **Top Hiring Employers in UAE:**  
-`Jobgether`, `Bybit`, `TALENTMATE`, `Binance`, `ByteDance`, `Revolut`, `Crewlia`, `WSP in the Middle East`
+`Jobgether`, `Bybit`, `TALENTMATE`, `Binance`, `ByteDance`, `Revolut`, `Crewlia`, `Deliveryhero`
 
 ---
 
@@ -42,7 +42,7 @@
 | **Bybit** | AI Product Manager | `Early Career (0-2 yrs)` | Product Management (APM) | Abu Dhabi, UAE; Kuala Lumpur, Malaysia | [Apply ↗](https://job-boards.eu.greenhouse.io/bybit/jobs/4958451101) |
 | **Bybit** | RWA Product Operations | `Early Career (0-2 yrs)` | Product Management (APM) | Abu Dhabi, UAE; Kuala Lumpur, Malaysia | [Apply ↗](https://job-boards.eu.greenhouse.io/bybit/jobs/4927159101) |
 
-👉 **[Browse Full Searchable Directory (351 Roles) in INTERNSHIPS.md →](./INTERNSHIPS.md)**
+👉 **[Browse Full Searchable Directory (355 Roles) in INTERNSHIPS.md →](./INTERNSHIPS.md)**
 
 ---
 
