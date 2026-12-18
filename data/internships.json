@@ -90,21 +90,75 @@
     "date_posted": "2026-12-18"
   },
   {
-    "company": "Emirates NBD",
-    "title": "Software Engineer- Graduate Trainee ( UAE Nationals)",
-    "category": "Graduate Program",
-    "discipline": "AI & Data",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4484181260",
-    "date_posted": "2026-12-17"
-  },
-  {
     "company": "MedTourEasy Bengaluru",
     "title": "Data Analyst Trainee",
     "category": "Graduate Program",
     "discipline": "AI & Data",
     "location": "United Arab Emirates",
     "url": "https://www.linkedin.com/jobs/view/4483057739",
+    "date_posted": "2026-12-18"
+  },
+  {
+    "company": "Citi",
+    "title": "Services - Summer Analyst, UAE - Dubai, 2027 (UAE Nationals ONLY)",
+    "category": "Internship",
+    "discipline": "AI & Data",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4475112818",
+    "date_posted": "2026-12-18"
+  },
+  {
+    "company": "Bain & Company",
+    "title": "Full Stack Software Engineer (TypeScript/Python)",
+    "category": "Early Career (0-2 yrs)",
+    "discipline": "Software Engineering",
+    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4493657832",
+    "date_posted": "2026-12-18"
+  },
+  {
+    "company": "Omterra",
+    "title": "Supply Chain Management Intern",
+    "category": "Internship",
+    "discipline": "AI & Data",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4502920825",
+    "date_posted": "2026-12-18"
+  },
+  {
+    "company": "TALENTMATE",
+    "title": "Quantitative Researcher",
+    "category": "Early Career (0-2 yrs)",
+    "discipline": "Quant",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4504105341",
+    "date_posted": "2026-12-18"
+  },
+  {
+    "company": "Honeywell Technologies",
+    "title": "Field Service Engineer - Students for Falcon program - UAE Nationals Only",
+    "category": "Internship",
+    "discipline": "Software Engineering",
+    "location": "United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4503965563",
+    "date_posted": "2026-12-18"
+  },
+  {
+    "company": "Horizontradingsolutions",
+    "title": "Stage - Trading Application Support Specialist - Finance de Marché",
+    "category": "Early Career (0-2 yrs)",
+    "discipline": "Software Engineering",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/4711698101",
+    "date_posted": "2026-12-18"
+  },
+  {
+    "company": "Emirates NBD",
+    "title": "Software Engineer- Graduate Trainee ( UAE Nationals)",
+    "category": "Graduate Program",
+    "discipline": "AI & Data",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4484181260",
     "date_posted": "2026-12-17"
   },
   {
@@ -357,6 +411,42 @@
     "discipline": "AI & Data",
     "location": "Dubai, Dubai, United Arab Emirates",
     "url": "https://www.linkedin.com/jobs/view/4495264271",
+    "date_posted": "2026-12-17"
+  },
+  {
+    "company": "Deloitte",
+    "title": "Oracle - BrightStar program - Part-Time For Students | UAE Nationals Only - Dubai",
+    "category": "Internship",
+    "discipline": "AI & Data",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4487752061",
+    "date_posted": "2026-12-17"
+  },
+  {
+    "company": "Mott MacDonald",
+    "title": "Graduate Mechanical Engineer",
+    "category": "Graduate Program",
+    "discipline": "Software Engineering",
+    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4487253776",
+    "date_posted": "2026-12-17"
+  },
+  {
+    "company": "Millennium",
+    "title": "Quantitative Developer",
+    "category": "Early Career (0-2 yrs)",
+    "discipline": "Quant",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4243685939",
+    "date_posted": "2026-12-17"
+  },
+  {
+    "company": "TALENTMATE",
+    "title": "Quantitative Trader/Developer",
+    "category": "Early Career (0-2 yrs)",
+    "discipline": "Quant",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4503492954",
     "date_posted": "2026-12-17"
   },
   {
@@ -2142,6 +2232,15 @@
     "date_posted": "2026-12-01"
   },
   {
+    "company": "Wood",
+    "title": "Graduate Instrument & Control Engineer (UAE National)",
+    "category": "Graduate Program",
+    "discipline": "Software Engineering",
+    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4471493789",
+    "date_posted": "2026-12-01"
+  },
+  {
     "company": "MedTourEasy Navi Mumbai",
     "title": "Data Analysis Trainee",
     "category": "Graduate Program",
@@ -2313,15 +2412,6 @@
     "date_posted": "2026-11-27"
   },
   {
-    "company": "Citi",
-    "title": "Services - Summer Analyst, UAE - Dubai, 2027 (UAE Nationals ONLY)",
-    "category": "Internship",
-    "discipline": "AI & Data",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4475112818",
-    "date_posted": "2026-11-27"
-  },
-  {
     "company": "noon",
     "title": "Software Development Engineer 1 - Backend",
     "category": "Early Career (0-2 yrs)",
@@ -2412,15 +2502,6 @@
     "date_posted": "2026-11-26"
   },
   {
-    "company": "Deloitte",
-    "title": "Oracle - BrightStar program - Part-Time For Students | UAE Nationals Only - Dubai",
-    "category": "Internship",
-    "discipline": "AI & Data",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4487752061",
-    "date_posted": "2026-11-26"
-  },
-  {
     "company": "Kraken",
     "title": "Sr Product Manager - Quantitative Growth",
     "category": "Early Career (0-2 yrs)",
@@ -2484,15 +2565,6 @@
     "date_posted": "2026-11-26"
   },
   {
-    "company": "Mott MacDonald",
-    "title": "Graduate Mechanical Engineer",
-    "category": "Graduate Program",
-    "discipline": "Software Engineering",
-    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4487253776",
-    "date_posted": "2026-11-25"
-  },
-  {
     "company": "Johnson Controls",
     "title": "Engineering Associate - UAE National",
     "category": "Early Career (0-2 yrs)",
@@ -2553,15 +2625,6 @@
     "discipline": "Software Engineering",
     "location": "United Arab Emirates",
     "url": "https://jobs.lever.co/jobgether/cf80c992-c76b-4be8-9a39-838c6177439f",
-    "date_posted": "2026-11-25"
-  },
-  {
-    "company": "Millennium",
-    "title": "Quantitative Developer",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "Quant",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4243685939",
     "date_posted": "2026-11-25"
   },
   {
@@ -2706,15 +2769,6 @@
     "discipline": "AI & Data",
     "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
     "url": "https://www.linkedin.com/jobs/view/4493668068",
-    "date_posted": "2026-11-23"
-  },
-  {
-    "company": "Bain & Company",
-    "title": "Full Stack Software Engineer (TypeScript/Python)",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "Software Engineering",
-    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4493657832",
     "date_posted": "2026-11-23"
   },
   {
