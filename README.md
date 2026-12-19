@@ -1,9 +1,9 @@
 # 🇦🇪 UAE Tech Internships & Early-Career Opportunities
 
 [![Auto-Sync Tech Listings](https://github.com/Kavyasree-351/UAE-Tech-internship/actions/workflows/auto_sync.yml/badge.svg)](https://github.com/Kavyasree-351/UAE-Tech-internship/actions/workflows/auto_sync.yml)
-![Active Opportunities](https://img.shields.io/badge/Active%20Positions-361-brightgreen)
+![Active Opportunities](https://img.shields.io/badge/Active%20Positions-341-brightgreen)
 ![Target Region](https://img.shields.io/badge/Region-Dubai%20%7C%20Abu%20Dhabi%20%7C%20UAE-blue)
-![Last Synchronized](https://img.shields.io/badge/Last%20Updated-2026-12-18-orange)
+![Last Synchronized](https://img.shields.io/badge/Last%20Updated-2026-12-19-orange)
 
 > **Curated directory of Software Engineering, AI/ML, Data Science, Quantitative Trading, and Associate Product Management (APM) opportunities for university students and fresh graduates (0–2 years) across the United Arab Emirates.**
 
@@ -13,17 +13,17 @@
 
 | Metric | Count | Highlight Disciplines & Levels |
 | :--- | :--- | :--- |
-| **Total Active Opportunities** | **`361`** | Across Dubai, Abu Dhabi, Sharjah & UAE-Remote |
-| 🎓 **Internships** | `50` | Summer, Winter, Off-Cycle, and Co-op placements |
-| 🚀 **Graduate Schemes / Traineeships** | `90` | Structured rotational & graduate cohorts |
-| 💼 **Early Career (0–2 yrs)** | `221` | Junior / Associate entry-level roles |
-| 💻 **Software Engineering** | `114` | Backend, Frontend, Full Stack, Mobile, DevOps, SRE |
-| 🤖 **AI & Data Science** | `173` | Machine Learning, GenAI, Data Analytics |
-| 📱 **Product Management (APM)** | `55` | Associate PM, Technical Product Analyst |
-| 📈 **Quantitative Trading** | `19` | Quant Dev, Algo Trading, Financial Engineering |
+| **Total Active Opportunities** | **`341`** | Across Dubai, Abu Dhabi, Sharjah & UAE-Remote |
+| 🎓 **Internships** | `46` | Summer, Winter, Off-Cycle, and Co-op placements |
+| 🚀 **Graduate Schemes / Traineeships** | `86` | Structured rotational & graduate cohorts |
+| 💼 **Early Career (0–2 yrs)** | `209` | Junior / Associate entry-level roles |
+| 💻 **Software Engineering** | `110` | Backend, Frontend, Full Stack, Mobile, DevOps, SRE |
+| 🤖 **AI & Data Science** | `160` | Machine Learning, GenAI, Data Analytics |
+| 📱 **Product Management (APM)** | `53` | Associate PM, Technical Product Analyst |
+| 📈 **Quantitative Trading** | `18` | Quant Dev, Algo Trading, Financial Engineering |
 
 **Top Hiring Employers in UAE:**  
-`Jobgether`, `Bybit`, `TALENTMATE`, `Binance`, `ByteDance`, `Revolut`, `Deliveryhero`, `Crewlia`
+`Jobgether`, `Bybit`, `TALENTMATE`, `ByteDance`, `Binance`, `Revolut`, `Crewlia`, `Deliveryhero`
 
 ---
 
@@ -42,7 +42,7 @@
 | **Hunter Bond** | Quant Developer - Up to $300k Base + Bonus | `Early Career (0-2 yrs)` | Quant | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4495484825) |
 | **Bybit** | Database Reliability Engineer Intern | `Internship` | AI & Data | Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur, Malaysia | [Apply ↗](https://job-boards.eu.greenhouse.io/bybit/jobs/5084234101) |
 
-👉 **[Browse Full Searchable Directory (361 Roles) in INTERNSHIPS.md →](./INTERNSHIPS.md)**
+👉 **[Browse Full Searchable Directory (341 Roles) in INTERNSHIPS.md →](./INTERNSHIPS.md)**
 
 ---
 
