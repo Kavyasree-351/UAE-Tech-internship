@@ -1,9 +1,9 @@
 # 🇦🇪 UAE Tech Internships & Early-Career Opportunities
 
 [![Auto-Sync Tech Listings](https://github.com/Kavyasree-351/UAE-Tech-internship/actions/workflows/auto_sync.yml/badge.svg)](https://github.com/Kavyasree-351/UAE-Tech-internship/actions/workflows/auto_sync.yml)
-![Active Opportunities](https://img.shields.io/badge/Active%20Positions-338-brightgreen)
+![Active Opportunities](https://img.shields.io/badge/Active%20Positions-340-brightgreen)
 ![Target Region](https://img.shields.io/badge/Region-Dubai%20%7C%20Abu%20Dhabi%20%7C%20UAE-blue)
-![Last Synchronized](https://img.shields.io/badge/Last%20Updated-2026-12-21-orange)
+![Last Synchronized](https://img.shields.io/badge/Last%20Updated-2026-12-22-orange)
 
 > **Curated directory of Software Engineering, AI/ML, Data Science, Quantitative Trading, and Associate Product Management (APM) opportunities for university students and fresh graduates (0–2 years) across the United Arab Emirates.**
 
@@ -13,14 +13,14 @@
 
 | Metric | Count | Highlight Disciplines & Levels |
 | :--- | :--- | :--- |
-| **Total Active Opportunities** | **`338`** | Across Dubai, Abu Dhabi, Sharjah & UAE-Remote |
-| 🎓 **Internships** | `47` | Summer, Winter, Off-Cycle, and Co-op placements |
+| **Total Active Opportunities** | **`340`** | Across Dubai, Abu Dhabi, Sharjah & UAE-Remote |
+| 🎓 **Internships** | `48` | Summer, Winter, Off-Cycle, and Co-op placements |
 | 🚀 **Graduate Schemes / Traineeships** | `85` | Structured rotational & graduate cohorts |
-| 💼 **Early Career (0–2 yrs)** | `206` | Junior / Associate entry-level roles |
-| 💻 **Software Engineering** | `108` | Backend, Frontend, Full Stack, Mobile, DevOps, SRE |
+| 💼 **Early Career (0–2 yrs)** | `207` | Junior / Associate entry-level roles |
+| 💻 **Software Engineering** | `107` | Backend, Frontend, Full Stack, Mobile, DevOps, SRE |
 | 🤖 **AI & Data Science** | `159` | Machine Learning, GenAI, Data Analytics |
-| 📱 **Product Management (APM)** | `54` | Associate PM, Technical Product Analyst |
-| 📈 **Quantitative Trading** | `17` | Quant Dev, Algo Trading, Financial Engineering |
+| 📱 **Product Management (APM)** | `55` | Associate PM, Technical Product Analyst |
+| 📈 **Quantitative Trading** | `19` | Quant Dev, Algo Trading, Financial Engineering |
 
 **Top Hiring Employers in UAE:**  
 `Jobgether`, `Bybit`, `TALENTMATE`, `ByteDance`, `Binance`, `Revolut`, `Crewlia`, `Omterra`
@@ -42,7 +42,7 @@
 | **Crewlia** | Software Engineer, New Grad (Zara) (Remote) | `Early Career (0-2 yrs)` | Software Engineering | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4501303108) |
 | **Crewlia** | Software Engineer, New Grad (Remote) | `Early Career (0-2 yrs)` | Software Engineering | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4501314496) |
 
-👉 **[Browse Full Searchable Directory (338 Roles) in INTERNSHIPS.md →](./INTERNSHIPS.md)**
+👉 **[Browse Full Searchable Directory (340 Roles) in INTERNSHIPS.md →](./INTERNSHIPS.md)**
 
 ---
 
