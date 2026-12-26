@@ -72,6 +72,15 @@
     "date_posted": "2026-12-25"
   },
   {
+    "company": "spiderSilk",
+    "title": "Product Manager (AI Products)",
+    "category": "Early Career (0-2 yrs)",
+    "discipline": "Product Management (APM)",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4417144347",
+    "date_posted": "2026-12-25"
+  },
+  {
     "company": "Payward",
     "title": "Software Engineer - Database - Bitnomial",
     "category": "Early Career (0-2 yrs)",
@@ -558,6 +567,15 @@
     "date_posted": "2026-12-22"
   },
   {
+    "company": "Geotab",
+    "title": "Product Manager",
+    "category": "Early Career (0-2 yrs)",
+    "discipline": "Product Management (APM)",
+    "location": "Dubai - Dubai",
+    "url": "https://job-boards.greenhouse.io/geotab/jobs/5436378008",
+    "date_posted": "2026-12-22"
+  },
+  {
     "company": "HSBC",
     "title": "Digital Product Manager",
     "category": "Early Career (0-2 yrs)",
@@ -933,15 +951,6 @@
     "discipline": "AI & Data",
     "location": "Dubai, Dubai, United Arab Emirates",
     "url": "https://www.linkedin.com/jobs/view/4503994163",
-    "date_posted": "2026-12-18"
-  },
-  {
-    "company": "Geotab",
-    "title": "Product Manager",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "Product Management (APM)",
-    "location": "Dubai - Dubai",
-    "url": "https://job-boards.greenhouse.io/geotab/jobs/5436378008",
     "date_posted": "2026-12-18"
   },
   {
@@ -2763,15 +2772,6 @@
     "date_posted": "2026-12-03"
   },
   {
-    "company": "spiderSilk",
-    "title": "Product Manager (AI Products)",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "Product Management (APM)",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4417144347",
-    "date_posted": "2026-12-03"
-  },
-  {
     "company": "Jobgether",
     "title": "FP&A AI Research Contributor",
     "category": "Early Career (0-2 yrs)",
@@ -3112,122 +3112,5 @@
     "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
     "url": "https://www.linkedin.com/jobs/view/4495820705",
     "date_posted": "2026-11-27"
-  },
-  {
-    "company": "Vanderlande",
-    "title": "IT Intern Trainee",
-    "category": "Internship",
-    "discipline": "AI & Data",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4495011939",
-    "date_posted": "2026-11-26"
-  },
-  {
-    "company": "TALENTMATE",
-    "title": "Product Manager Growth Intelligence",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "Product Management (APM)",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4495298555",
-    "date_posted": "2026-11-26"
-  },
-  {
-    "company": "TALENTMATE",
-    "title": "RWA Product Manager",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "Product Management (APM)",
-    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4495516010",
-    "date_posted": "2026-11-26"
-  },
-  {
-    "company": "Durlston Partners",
-    "title": "Product Manager",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "Product Management (APM)",
-    "location": "Abu Dhabi Emirate, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4493497525",
-    "date_posted": "2026-11-26"
-  },
-  {
-    "company": "Set2Recruit",
-    "title": "Perception Data Engineer",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "AI & Data",
-    "location": "Abu Dhabi Emirate, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4493814794",
-    "date_posted": "2026-11-26"
-  },
-  {
-    "company": "Zutari",
-    "title": "Graduate Authority Liaison Engineer (UAEN)",
-    "category": "Graduate Program",
-    "discipline": "AI & Data",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4479562579",
-    "date_posted": "2026-11-26"
-  },
-  {
-    "company": "Hire Rightt - Executive Search & HR Advisory",
-    "title": "Engineering Trainee [ Emarati Talent ]",
-    "category": "Graduate Program",
-    "discipline": "AI & Data",
-    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4495024495",
-    "date_posted": "2026-11-26"
-  },
-  {
-    "company": "Careernet",
-    "title": "AI Engineer- Emiratization",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "AI & Data",
-    "location": "Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4493815373",
-    "date_posted": "2026-11-26"
-  },
-  {
-    "company": "Jacobs",
-    "title": "Graduate Electrical Engineer - Dubai - Emiratization",
-    "category": "Graduate Program",
-    "discipline": "AI & Data",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4495523904",
-    "date_posted": "2026-11-26"
-  },
-  {
-    "company": "Sgs",
-    "title": "Civil QA/QC Inspectors - 6 Months",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "Software Engineering",
-    "location": "UAE, UAE",
-    "url": "https://jobs.smartrecruiters.com/sgs/744000163865638",
-    "date_posted": "2026-11-26"
-  },
-  {
-    "company": "Emirates Investment Bank pjsc",
-    "title": "Treasury Graduate Trainee Associate (SINYAR program)",
-    "category": "Graduate Program",
-    "discipline": "AI & Data",
-    "location": "Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4495007531",
-    "date_posted": "2026-11-26"
-  },
-  {
-    "company": "Printerpix",
-    "title": "Associate AI Engineer",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "AI & Data",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4504813755",
-    "date_posted": "2026-11-26"
-  },
-  {
-    "company": "Loftorbital",
-    "title": "Program Quality Engineer",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "Software Engineering",
-    "location": "Abu Dhabi",
-    "url": "https://jobs.lever.co/loftorbital/7c7f92d0-7d7c-40fc-889d-15147b815fb1",
-    "date_posted": "2026-11-26"
   }
 ]
