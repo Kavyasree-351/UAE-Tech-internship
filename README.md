@@ -1,7 +1,7 @@
 # 🇦🇪 UAE Tech Internships & Early-Career Opportunities
 
 [![Auto-Sync Tech Listings](https://github.com/Kavyasree-351/UAE-Tech-internship/actions/workflows/auto_sync.yml/badge.svg)](https://github.com/Kavyasree-351/UAE-Tech-internship/actions/workflows/auto_sync.yml)
-![Active Opportunities](https://img.shields.io/badge/Active%20Positions-346-brightgreen)
+![Active Opportunities](https://img.shields.io/badge/Active%20Positions-349-brightgreen)
 ![Target Region](https://img.shields.io/badge/Region-Dubai%20%7C%20Abu%20Dhabi%20%7C%20UAE-blue)
 ![Last Synchronized](https://img.shields.io/badge/Last%20Updated-2026-12-26-orange)
 
@@ -13,17 +13,17 @@
 
 | Metric | Count | Highlight Disciplines & Levels |
 | :--- | :--- | :--- |
-| **Total Active Opportunities** | **`346`** | Across Dubai, Abu Dhabi, Sharjah & UAE-Remote |
+| **Total Active Opportunities** | **`349`** | Across Dubai, Abu Dhabi, Sharjah & UAE-Remote |
 | 🎓 **Internships** | `47` | Summer, Winter, Off-Cycle, and Co-op placements |
-| 🚀 **Graduate Schemes / Traineeships** | `84` | Structured rotational & graduate cohorts |
-| 💼 **Early Career (0–2 yrs)** | `215` | Junior / Associate entry-level roles |
-| 💻 **Software Engineering** | `106` | Backend, Frontend, Full Stack, Mobile, DevOps, SRE |
-| 🤖 **AI & Data Science** | `156` | Machine Learning, GenAI, Data Analytics |
+| 🚀 **Graduate Schemes / Traineeships** | `85` | Structured rotational & graduate cohorts |
+| 💼 **Early Career (0–2 yrs)** | `217` | Junior / Associate entry-level roles |
+| 💻 **Software Engineering** | `107` | Backend, Frontend, Full Stack, Mobile, DevOps, SRE |
+| 🤖 **AI & Data Science** | `158` | Machine Learning, GenAI, Data Analytics |
 | 📱 **Product Management (APM)** | `63` | Associate PM, Technical Product Analyst |
 | 📈 **Quantitative Trading** | `21` | Quant Dev, Algo Trading, Financial Engineering |
 
 **Top Hiring Employers in UAE:**  
-`Bybit`, `Jobgether`, `Binance`, `ByteDance`, `Crewlia`, `TALENTMATE`, `Revolut`, `HiredBuddy`
+`Bybit`, `Jobgether`, `ByteDance`, `Binance`, `Crewlia`, `TALENTMATE`, `Revolut`, `HiredBuddy`
 
 ---
 
@@ -31,18 +31,18 @@
 
 | Company | Role Title | Category | Discipline | Location | Apply |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Crewlia** | Quantitative Rates Researcher (Remote) | `Early Career (0-2 yrs)` | Quant | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4499201212) |
+| **ByteDance** | AI Application Development Engineer Intern (Corporate Service System - Procurement) - 2027 Start | `Internship` | AI & Data | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4474561047) |
+| **Easygenerator** | Product Manager | `Early Career (0-2 yrs)` | Product Management (APM) | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4482084976) |
+| **ADNOC Group** | Graduate Trainee - Technology (UAE Nationals) | `Graduate Program` | AI & Data | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4370329661) |
+| **ADNOC Group** | Graduate Trainee - Engineering & Science (UAE Nationals) | `Graduate Program` | AI & Data | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4370336149) |
+| **Payward** | Software Engineer II – AI Infrastructure - Intelligence & Personalisation | `Early Career (0-2 yrs)` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4497579293) |
+| **LinkedIn Connect Africa** | Software Engineer | `Early Career (0-2 yrs)` | Software Engineering | Sharjah Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504294618) |
 | **Crewlia** | Associate Forward Deployed Engineer (aFDE) | `Early Career (0-2 yrs)` | Software Engineering | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4505141987) |
 | **Crewlia** | Software Engineer, New Grad (Remote) | `Early Career (0-2 yrs)` | Software Engineering | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4501314496) |
 | **Johnson Controls** | Engineering Associate "UAE Nationals" - Dubai | `Early Career (0-2 yrs)` | AI & Data | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4488265379) |
-| **Ardvest** | AI Engineer UAE | `Early Career (0-2 yrs)` | AI & Data | Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504253857) |
-| **Property Finder** | Associate, Product Analytics | `Early Career (0-2 yrs)` | AI & Data | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4482084703) |
-| **HiredBuddy** | Junior Product Manager | `Early Career (0-2 yrs)` | Product Management (APM) | Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4505257228) |
-| **Ounass** | Product Manager (Catalog) | `Early Career (0-2 yrs)` | Product Management (APM) | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4505267445) |
-| **Petroleum Academic Project** | Data Scientist / Applied Data Scientist | `Early Career (0-2 yrs)` | AI & Data | Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504250487) |
-| **spiderSilk** | Product Manager (AI Products) | `Early Career (0-2 yrs)` | Product Management (APM) | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4417144347) |
-| **Payward** | Software Engineer - Database - Bitnomial | `Early Career (0-2 yrs)` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4496924459) |
 
-👉 **[Browse Full Searchable Directory (346 Roles) in INTERNSHIPS.md →](./INTERNSHIPS.md)**
+👉 **[Browse Full Searchable Directory (349 Roles) in INTERNSHIPS.md →](./INTERNSHIPS.md)**
 
 ---
 
