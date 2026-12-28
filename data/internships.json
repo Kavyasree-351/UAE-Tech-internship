@@ -1,5 +1,23 @@
 [
   {
+    "company": "MedTourEasy Dubai",
+    "title": "Data Analytics Trainee",
+    "category": "Graduate Program",
+    "discipline": "AI & Data",
+    "location": "United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4503657080",
+    "date_posted": "2026-12-28"
+  },
+  {
+    "company": "TWG Tea Company",
+    "title": "Junior Application Developer",
+    "category": "Early Career (0-2 yrs)",
+    "discipline": "Software Engineering",
+    "location": "Dubai, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4496562802",
+    "date_posted": "2026-12-28"
+  },
+  {
     "company": "MedTourEasy Bengaluru",
     "title": "Data Analyst Trainee",
     "category": "Graduate Program",
@@ -60,6 +78,24 @@
     "discipline": "Product Management (APM)",
     "location": "United Arab Emirates",
     "url": "https://www.linkedin.com/jobs/view/4438191354",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "company": "Maaloomatiia Academy",
+    "title": "n eight n developer",
+    "category": "Early Career (0-2 yrs)",
+    "discipline": "Software Engineering",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4387524293",
+    "date_posted": "2026-12-27"
+  },
+  {
+    "company": "Seddiqi Holding",
+    "title": "Assistant Product Manager",
+    "category": "Early Career (0-2 yrs)",
+    "discipline": "Product Management (APM)",
+    "location": "Dubai, Dubai, United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4505509746",
     "date_posted": "2026-12-27"
   },
   {
@@ -285,15 +321,6 @@
     "discipline": "Software Engineering",
     "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
     "url": "https://www.linkedin.com/jobs/view/4504998014",
-    "date_posted": "2026-12-24"
-  },
-  {
-    "company": "MedTourEasy Dubai",
-    "title": "Data Analytics Trainee",
-    "category": "Graduate Program",
-    "discipline": "AI & Data",
-    "location": "United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4503657080",
     "date_posted": "2026-12-24"
   },
   {
@@ -2682,15 +2709,6 @@
     "date_posted": "2026-12-05"
   },
   {
-    "company": "Maaloomatiia Academy",
-    "title": "n eight n developer",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "Software Engineering",
-    "location": "Dubai, Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4387524293",
-    "date_posted": "2026-12-05"
-  },
-  {
     "company": "MedTourEasy Mumbai",
     "title": "Data Analyst Trainee",
     "category": "Graduate Program",
@@ -2943,15 +2961,6 @@
     "date_posted": "2026-12-01"
   },
   {
-    "company": "TWG Tea Company",
-    "title": "Junior Application Developer",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "Software Engineering",
-    "location": "Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4496562802",
-    "date_posted": "2026-12-01"
-  },
-  {
     "company": "dubizzle",
     "title": "Machine Learning - Intern",
     "category": "Internship",
@@ -3085,23 +3094,5 @@
     "location": "United Arab Emirates",
     "url": "https://www.linkedin.com/jobs/view/4461933603",
     "date_posted": "2026-11-29"
-  },
-  {
-    "company": "Al Salah Holding",
-    "title": "Junior Web Developer – AI Coder",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "AI & Data",
-    "location": "Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4485505188",
-    "date_posted": "2026-11-28"
-  },
-  {
-    "company": "FinSentinal",
-    "title": "Algorithmic Trading Research Intern (Unpaid, Remote, Flexible Hours) | FS-J021",
-    "category": "Internship",
-    "discipline": "AI & Data",
-    "location": "Dubai, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4494253501",
-    "date_posted": "2026-11-28"
   }
 ]
