@@ -1,6 +1,6 @@
 # 🎓 Full Directory: UAE Tech Internships & Early Careers
 
-**Last Synchronized:** `2026-12-29` | **Active Openings:** `349`
+**Last Synchronized:** `2026-12-29` | **Active Openings:** `351`
 
 > 💡 **Search Tip:** Press `Ctrl + F` (or `Cmd + F` on Mac) to search for specific roles, frameworks, companies, or cities (`Dubai`, `Abu Dhabi`, `Remote`).
 
@@ -20,14 +20,24 @@
 
 | Company | Role Title | Category | Discipline | Location | Apply Link | Date Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Revolut** | Internship Programme 2027: Software Engineer (iOS) | `Internship` | Software Engineering | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4419092695) | 2026-12-29 |
+| **Revolut** | Graduate Programme 2027: Software Engineer (Java) | `Graduate Program` | Software Engineering | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4419304313) | 2026-12-29 |
+| **PT. Kayan LNG Nusantara** | Software Engineer | `Early Career (0-2 yrs)` | Software Engineering | Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4505099102) | 2026-12-29 |
+| **MedTourEasy Jaipur** | Data Analytics Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4484538597) | 2026-12-29 |
+| **MedTourEasy Delhi** | Data Analysis trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4503825236) | 2026-12-29 |
+| **MedTourEasy Bengaluru** | Data Analyst Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4483057739) | 2026-12-29 |
+| **Kraken** | Software Engineer II - React Native - Consumer Growth | `Early Career (0-2 yrs)` | Software Engineering | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4490103223) | 2026-12-29 |
+| **Gorgon LNG Project.** | Software Engineer | `Early Career (0-2 yrs)` | Software Engineering | Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4506219227) | 2026-12-29 |
+| **Crewlia** | Software Engineer, New Grad (Remote) | `Early Career (0-2 yrs)` | Software Engineering | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4501314496) | 2026-12-29 |
+| **Crewlia** | Software Engineer, New Grad (Zara) (Remote) | `Early Career (0-2 yrs)` | Software Engineering | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4501303108) | 2026-12-29 |
+| **ByteDance** | Enterprise Services AI Agent Engineer Graduate (Corporate Service System - Workplace Service) - 2027 Start | `Graduate Program` | AI & Data | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4475060299) | 2026-12-29 |
+| **Binance** | Content Product Manager（12 months contractor） | `Early Career (0-2 yrs)` | Product Management (APM) | Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan; United Arab Emirates | [Apply ↗](https://job-boards.eu.greenhouse.io/binance/jobs/5036521101) | 2026-12-29 |
 | **TWG Tea Company** | Junior Application Developer | `Early Career (0-2 yrs)` | Software Engineering | Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4496562802) | 2026-12-28 |
 | **TAT IT Technolgies** | IT Associate – AI & Process Automation ,IT Infrastructure & Cybersecurity | `Early Career (0-2 yrs)` | AI & Data | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4505563993) | 2026-12-28 |
 | **Parsons Corporation** | Junior AI Specialist (UAE National) | `Early Career (0-2 yrs)` | AI & Data | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4506845183) | 2026-12-28 |
 | **MedTourEasy Dubai** | Data Analytics Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4503657080) | 2026-12-28 |
-| **MedTourEasy Bengaluru** | Data Analyst Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4483057739) | 2026-12-28 |
 | **Mdtresy Medical Travel Pvt Ltd** | Data Analyst Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4484188633) | 2026-12-28 |
 | **Epic Markets** | Full-Stack Software Engineer | `Early Career (0-2 yrs)` | Software Engineering | Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504788492) | 2026-12-28 |
-| **Crewlia** | Software Engineer, New Grad (Remote) | `Early Career (0-2 yrs)` | Software Engineering | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4501314496) | 2026-12-28 |
 | **Bybit** | Security Operations Engineer | `Early Career (0-2 yrs)` | Software Engineering | Dubai, UAE | [Apply ↗](https://job-boards.eu.greenhouse.io/bybit/jobs/5019167101) | 2026-12-28 |
 | **BCG X** | Visiting Forward Deployed AI Scientist, Internship, Middle East - BCG X | `Internship` | AI & Data | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4455453875) | 2026-12-28 |
 | **Alstom** | Engineer (UAE National) | `Early Career (0-2 yrs)` | Software Engineering | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4505005940) | 2026-12-28 |
@@ -62,8 +72,6 @@
 | **Technology Innovation Institute** | Integration Engineer | `Early Career (0-2 yrs)` | Software Engineering | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4318285225) | 2026-12-24 |
 | **Saal.ai** | Junior Data Engineer | `Early Career (0-2 yrs)` | AI & Data | Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504208024) | 2026-12-24 |
 | **Payward** | Software Engineer - Database - Bitnomial | `Early Career (0-2 yrs)` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4496924459) | 2026-12-24 |
-| **MedTourEasy Jaipur** | Data Analytics Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4484538597) | 2026-12-24 |
-| **MedTourEasy Delhi** | Data Analysis trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4503825236) | 2026-12-24 |
 | **Mdtresy Medical Travel Pvt Ltd** | Data Anslyst Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504986726) | 2026-12-24 |
 | **KamelPay** | Product Manager – Card Issuing & Merchant Acquiring | `Early Career (0-2 yrs)` | Product Management (APM) | Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4506152893) | 2026-12-24 |
 | **INAMARCA, LDA** | Full Stack Developer | `Early Career (0-2 yrs)` | Software Engineering | Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504205615) | 2026-12-24 |
@@ -127,7 +135,6 @@
 | **Gini Talent** | Junior Software Engineer | `Early Career (0-2 yrs)` | Software Engineering | Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504592121) | 2026-12-21 |
 | **Emirates Islamic** | Assistant Manager – AI and Projects (UAEN Only) | `Early Career (0-2 yrs)` | AI & Data | Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4495767987) | 2026-12-21 |
 | **Emirates Islamic** | Product Manager - Wealth Management | `Early Career (0-2 yrs)` | Product Management (APM) | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504578489) | 2026-12-21 |
-| **Crewlia** | Software Engineer, New Grad (Zara) (Remote) | `Early Career (0-2 yrs)` | Software Engineering | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4501303108) | 2026-12-21 |
 | **Crewlia** | Associate Forward Deployed Engineer (aFDE) (Remote) | `Early Career (0-2 yrs)` | Software Engineering | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504573260) | 2026-12-21 |
 | **Bybit** | Database Reliability Engineer Intern | `Internship` | AI & Data | Abu Dhabi, UAE; Hong Kong SAR; Kuala Lumpur, Malaysia | [Apply ↗](https://job-boards.eu.greenhouse.io/bybit/jobs/5084234101) | 2026-12-21 |
 | **Binance** | Recommendation Strategy Product Manager | `Early Career (0-2 yrs)` | Product Management (APM) | Australia; Hong Kong; Malaysia; Singapore; Taiwan; United Arab Emirates | [Apply ↗](https://job-boards.eu.greenhouse.io/binance/jobs/5040940101) | 2026-12-21 |
@@ -183,7 +190,6 @@
 | **Bybit** | Data Warehouse Engineer | `Early Career (0-2 yrs)` | AI & Data | Abu Dhabi, UAE | [Apply ↗](https://job-boards.eu.greenhouse.io/bybit/jobs/5039767101) | 2026-12-17 |
 | **Bybit** | Security Compliance Engineer | `Early Career (0-2 yrs)` | Software Engineering | Dubai, UAE | [Apply ↗](https://job-boards.eu.greenhouse.io/bybit/jobs/5019120101) | 2026-12-17 |
 | **Bybit** | Blockchain Expert | `Early Career (0-2 yrs)` | AI & Data | Abu Dhabi, UAE | [Apply ↗](https://job-boards.eu.greenhouse.io/bybit/jobs/4860230101) | 2026-12-17 |
-| **Binance** | Content Product Manager（12 months contractor） | `Early Career (0-2 yrs)` | Product Management (APM) | Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan; United Arab Emirates | [Apply ↗](https://job-boards.eu.greenhouse.io/binance/jobs/5036521101) | 2026-12-17 |
 | **BettingJobs** | Mid-Level Integration Developer | `Early Career (0-2 yrs)` | Software Engineering | Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4493416482) | 2026-12-17 |
 | **Al-Futtaim** | Associate Engineer Program - Al-Futtaim Contracting | `Early Career (0-2 yrs)` | AI & Data | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4495264271) | 2026-12-17 |
 | **Zutari** | Graduate Civil Engineer | `Graduate Program` | Software Engineering | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4478566271) | 2026-12-16 |
@@ -286,10 +292,7 @@
 | **Amazon Web Services (AWS)** | Data Center Technician - 2027 Internship | `Internship` | AI & Data | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4477830845) | 2026-12-09 |
 | **Amazon** | Product Manager - Pricing, MEA Pricing | `Early Career (0-2 yrs)` | Product Management (APM) | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4492989213) | 2026-12-09 |
 | **Venture Search** | Quantitative Researcher / Index-Rebal | `Early Career (0-2 yrs)` | Quant | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4497457516) | 2026-12-08 |
-| **Revolut** | Internship Programme 2027: Software Engineer (iOS) | `Internship` | Software Engineering | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4419092695) | 2026-12-08 |
-| **Revolut** | Graduate Programme 2027: Software Engineer (Java) | `Graduate Program` | Software Engineering | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4419304313) | 2026-12-08 |
 | **NMDC Dredging & Marine** | Fresh Graduate - Coastal Engineer | `Graduate Program` | Software Engineering | Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4496876545) | 2026-12-08 |
-| **Kraken** | Software Engineer II - React Native - Consumer Growth | `Early Career (0-2 yrs)` | Software Engineering | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4490103223) | 2026-12-08 |
 | **Jobgether** | Product Manager [IC5] | `Early Career (0-2 yrs)` | Product Management (APM) | United Arab Emirates | [Apply ↗](https://jobs.lever.co/jobgether/452e8c4f-5f63-4334-b621-b0b98c88865e) | 2026-12-08 |
 | **Jobgether** | Site Reliability Engineer [IC3] | `Early Career (0-2 yrs)` | Software Engineering | United Arab Emirates | [Apply ↗](https://jobs.lever.co/jobgether/e324d3ac-fdb9-40a3-b74b-f42472be0d60) | 2026-12-08 |
 | **Hiire.co** | AI Engineer LLMs, Quantitative Research & Financial Markets | `Early Career (0-2 yrs)` | AI & Data | Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4498671980) | 2026-12-08 |
@@ -315,7 +318,6 @@
 | **Deliveryhero** | Manager Engineering- Backend (Golang) | `Early Career (0-2 yrs)` | Software Engineering | Dubai, UAE | [Apply ↗](https://jobs.smartrecruiters.com/deliveryhero/744000163981299) | 2026-12-07 |
 | **Coding School** | Technical Content and Training Intern | `Internship` | AI & Data | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4492386493) | 2026-12-07 |
 | **ByteDance** | AI Product Manager Graduate (Corporate Information Systems - AI Vertical Scenarios) - 2027 Start | `Graduate Program` | Product Management (APM) | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4475059329) | 2026-12-07 |
-| **ByteDance** | Enterprise Services AI Agent Engineer Graduate (Corporate Service System - Workplace Service) - 2027 Start | `Graduate Program` | AI & Data | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4475060299) | 2026-12-07 |
 | **Apparel Group** | Data Scientist | `Early Career (0-2 yrs)` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4499232355) | 2026-12-07 |
 | **WSP in the Middle East** | Graduate Engineer - Building Structures _ (Emirati National) | `Graduate Program` | Software Engineering | Sharjah, Sharjah Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4463466778) | 2026-12-06 |
 | **MedTourEasy Bengaluru** | AI Data Analytics Trainee | `Graduate Program` | AI & Data | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4489576123) | 2026-12-06 |
@@ -372,13 +374,19 @@
 
 ---
 
-### 💻 Software Engineering (108 Roles)
+### 💻 Software Engineering (110 Roles)
 
 | Company | Role Title | Level | Location | Apply | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Revolut** | Internship Programme 2027: Software Engineer (iOS) | `Internship` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4419092695) | 2026-12-29 |
+| **Revolut** | Graduate Programme 2027: Software Engineer (Java) | `Graduate Program` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4419304313) | 2026-12-29 |
+| **PT. Kayan LNG Nusantara** | Software Engineer | `Early Career (0-2 yrs)` | Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4505099102) | 2026-12-29 |
+| **Kraken** | Software Engineer II - React Native - Consumer Growth | `Early Career (0-2 yrs)` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4490103223) | 2026-12-29 |
+| **Gorgon LNG Project.** | Software Engineer | `Early Career (0-2 yrs)` | Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4506219227) | 2026-12-29 |
+| **Crewlia** | Software Engineer, New Grad (Remote) | `Early Career (0-2 yrs)` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4501314496) | 2026-12-29 |
+| **Crewlia** | Software Engineer, New Grad (Zara) (Remote) | `Early Career (0-2 yrs)` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4501303108) | 2026-12-29 |
 | **TWG Tea Company** | Junior Application Developer | `Early Career (0-2 yrs)` | Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4496562802) | 2026-12-28 |
 | **Epic Markets** | Full-Stack Software Engineer | `Early Career (0-2 yrs)` | Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504788492) | 2026-12-28 |
-| **Crewlia** | Software Engineer, New Grad (Remote) | `Early Career (0-2 yrs)` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4501314496) | 2026-12-28 |
 | **Bybit** | Security Operations Engineer | `Early Career (0-2 yrs)` | Dubai, UAE | [Apply ↗](https://job-boards.eu.greenhouse.io/bybit/jobs/5019167101) | 2026-12-28 |
 | **Alstom** | Engineer (UAE National) | `Early Career (0-2 yrs)` | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4505005940) | 2026-12-28 |
 | **Maaloomatiia Academy** | n eight n developer | `Early Career (0-2 yrs)` | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4387524293) | 2026-12-27 |
@@ -406,7 +414,6 @@
 | **Parsons Corporation** | Engineering System & Management Intern (UAE National) | `Internship` | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504589745) | 2026-12-21 |
 | **Omterra** | Automation Engineering Intern | `Internship` | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4503673601) | 2026-12-21 |
 | **Gini Talent** | Junior Software Engineer | `Early Career (0-2 yrs)` | Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504592121) | 2026-12-21 |
-| **Crewlia** | Software Engineer, New Grad (Zara) (Remote) | `Early Career (0-2 yrs)` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4501303108) | 2026-12-21 |
 | **Crewlia** | Associate Forward Deployed Engineer (aFDE) (Remote) | `Early Career (0-2 yrs)` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504573260) | 2026-12-21 |
 | **IEEE SSCS EUI** | Full Stack Developer | `Early Career (0-2 yrs)` | Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4503341805) | 2026-12-19 |
 | **Vertiv** | API Developer | `Early Career (0-2 yrs)` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4452350341) | 2026-12-18 |
@@ -457,10 +464,7 @@
 | **Revolut** | Graduate Programme 2027: Software Engineer (Android) | `Graduate Program` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4419092671) | 2026-12-09 |
 | **Jobgether** | Security Operations Engineer | `Early Career (0-2 yrs)` | United Arab Emirates | [Apply ↗](https://jobs.lever.co/jobgether/16a0095c-b9f4-4818-901a-ed68411c7536) | 2026-12-09 |
 | **Geotab** | Software Developer | `Early Career (0-2 yrs)` | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4475340211) | 2026-12-09 |
-| **Revolut** | Internship Programme 2027: Software Engineer (iOS) | `Internship` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4419092695) | 2026-12-08 |
-| **Revolut** | Graduate Programme 2027: Software Engineer (Java) | `Graduate Program` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4419304313) | 2026-12-08 |
 | **NMDC Dredging & Marine** | Fresh Graduate - Coastal Engineer | `Graduate Program` | Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4496876545) | 2026-12-08 |
-| **Kraken** | Software Engineer II - React Native - Consumer Growth | `Early Career (0-2 yrs)` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4490103223) | 2026-12-08 |
 | **Jobgether** | Site Reliability Engineer [IC3] | `Early Career (0-2 yrs)` | United Arab Emirates | [Apply ↗](https://jobs.lever.co/jobgether/e324d3ac-fdb9-40a3-b74b-f42472be0d60) | 2026-12-08 |
 | **Emirates NBD** | UAE National - Software Engineer | `Early Career (0-2 yrs)` | Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4497419968) | 2026-12-08 |
 | **Deyaar Development** | Facilities Engineer (Graduate Development Program) | `Graduate Program` | Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4499863928) | 2026-12-08 |
@@ -491,10 +495,13 @@
 
 | Company | Role Title | Level | Location | Apply | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **MedTourEasy Jaipur** | Data Analytics Trainee | `Graduate Program` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4484538597) | 2026-12-29 |
+| **MedTourEasy Delhi** | Data Analysis trainee | `Graduate Program` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4503825236) | 2026-12-29 |
+| **MedTourEasy Bengaluru** | Data Analyst Trainee | `Graduate Program` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4483057739) | 2026-12-29 |
+| **ByteDance** | Enterprise Services AI Agent Engineer Graduate (Corporate Service System - Workplace Service) - 2027 Start | `Graduate Program` | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4475060299) | 2026-12-29 |
 | **TAT IT Technolgies** | IT Associate – AI & Process Automation ,IT Infrastructure & Cybersecurity | `Early Career (0-2 yrs)` | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4505563993) | 2026-12-28 |
 | **Parsons Corporation** | Junior AI Specialist (UAE National) | `Early Career (0-2 yrs)` | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4506845183) | 2026-12-28 |
 | **MedTourEasy Dubai** | Data Analytics Trainee | `Graduate Program` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4503657080) | 2026-12-28 |
-| **MedTourEasy Bengaluru** | Data Analyst Trainee | `Graduate Program` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4483057739) | 2026-12-28 |
 | **Mdtresy Medical Travel Pvt Ltd** | Data Analyst Trainee | `Graduate Program` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4484188633) | 2026-12-28 |
 | **BCG X** | Visiting Forward Deployed AI Scientist, Internship, Middle East - BCG X | `Internship` | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4455453875) | 2026-12-28 |
 | **Agency Helix** | AI Solutions Developer – AI Agents & Automation | `Early Career (0-2 yrs)` | Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4506814869) | 2026-12-28 |
@@ -511,8 +518,6 @@
 | **Ardvest** | AI Engineer UAE | `Early Career (0-2 yrs)` | Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504253857) | 2026-12-25 |
 | **Saal.ai** | Junior Data Engineer | `Early Career (0-2 yrs)` | Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504208024) | 2026-12-24 |
 | **Payward** | Software Engineer - Database - Bitnomial | `Early Career (0-2 yrs)` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4496924459) | 2026-12-24 |
-| **MedTourEasy Jaipur** | Data Analytics Trainee | `Graduate Program` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4484538597) | 2026-12-24 |
-| **MedTourEasy Delhi** | Data Analysis trainee | `Graduate Program` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4503825236) | 2026-12-24 |
 | **Mdtresy Medical Travel Pvt Ltd** | Data Anslyst Trainee | `Graduate Program` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504986726) | 2026-12-24 |
 | **Bilfinger** | Traineeship Electrical, Instrumentation & High Voltage | `Graduate Program` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504216964) | 2026-12-24 |
 | **TikTok** | TCN Campaign Operations Intern (TikTok LIVE) - 2027 Start | `Internship` | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504696824) | 2026-12-23 |
@@ -623,7 +628,6 @@
 | **MedTourEasy Mumbai** | Data Analysis Trainee | `Graduate Program` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4498073899) | 2026-12-07 |
 | **MedTourEasy Abu Dhabi** | Analytics Trainee | `Graduate Program` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4497788843) | 2026-12-07 |
 | **Coding School** | Technical Content and Training Intern | `Internship` | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4492386493) | 2026-12-07 |
-| **ByteDance** | Enterprise Services AI Agent Engineer Graduate (Corporate Service System - Workplace Service) - 2027 Start | `Graduate Program` | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4475060299) | 2026-12-07 |
 | **Apparel Group** | Data Scientist | `Early Career (0-2 yrs)` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4499232355) | 2026-12-07 |
 | **MedTourEasy Bengaluru** | AI Data Analytics Trainee | `Graduate Program` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4489576123) | 2026-12-06 |
 | **ByteDance** | Enterprise Services AI Agent Engineer Project Intern (Corporate Service System - Global Travel) - 2026 Start（BS/MS） | `Internship` | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4474546807) | 2026-12-06 |
@@ -655,6 +659,7 @@
 
 | Company | Role Title | Level | Location | Apply | Posted |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Binance** | Content Product Manager（12 months contractor） | `Early Career (0-2 yrs)` | Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan; United Arab Emirates | [Apply ↗](https://job-boards.eu.greenhouse.io/binance/jobs/5036521101) | 2026-12-29 |
 | **Abu Dhabi Commercial Bank** | Product Manager - Cash Management | `Early Career (0-2 yrs)` | Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4504769774) | 2026-12-28 |
 | **7TX** | Product Manager | `Early Career (0-2 yrs)` | Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4503188392) | 2026-12-28 |
 | **Vertiv** | Product Manager, Busbars | `Early Career (0-2 yrs)` | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4438191354) | 2026-12-27 |
@@ -690,7 +695,6 @@
 | **Bybit** | RWA Product Manager | `Early Career (0-2 yrs)` | Abu Dhabi, UAE | [Apply ↗](https://job-boards.eu.greenhouse.io/bybit/jobs/4953468101) | 2026-12-17 |
 | **Bybit** | AI Product Manager | `Early Career (0-2 yrs)` | Abu Dhabi, UAE; Kuala Lumpur, Malaysia | [Apply ↗](https://job-boards.eu.greenhouse.io/bybit/jobs/4958451101) | 2026-12-17 |
 | **Bybit** | RWA Product Operations | `Early Career (0-2 yrs)` | Abu Dhabi, UAE; Kuala Lumpur, Malaysia | [Apply ↗](https://job-boards.eu.greenhouse.io/bybit/jobs/4927159101) | 2026-12-17 |
-| **Binance** | Content Product Manager（12 months contractor） | `Early Career (0-2 yrs)` | Australia; Hong Kong; Malaysia; New Zealand; Singapore; Taiwan; United Arab Emirates | [Apply ↗](https://job-boards.eu.greenhouse.io/binance/jobs/5036521101) | 2026-12-17 |
 | **TALENTMATE** | Cloud Bundles Product Manager | `Early Career (0-2 yrs)` | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4503205319) | 2026-12-16 |
 | **Geotab** | Product Analyst | `Early Career (0-2 yrs)` | Dubai - Dubai | [Apply ↗](https://job-boards.greenhouse.io/geotab/jobs/5371570008) | 2026-12-16 |
 | **Al-Futtaim** | Product Manager | Retail | Corporate | Dubai | `Early Career (0-2 yrs)` | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4503046352) | 2026-12-16 |
