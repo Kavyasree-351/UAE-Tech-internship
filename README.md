@@ -1,7 +1,7 @@
 # 🇦🇪 UAE Tech Internships & Early-Career Opportunities
 
 [![Auto-Sync Tech Listings](https://github.com/Kavyasree-351/UAE-Tech-internship/actions/workflows/auto_sync.yml/badge.svg)](https://github.com/Kavyasree-351/UAE-Tech-internship/actions/workflows/auto_sync.yml)
-![Active Opportunities](https://img.shields.io/badge/Active%20Positions-351-brightgreen)
+![Active Opportunities](https://img.shields.io/badge/Active%20Positions-353-brightgreen)
 ![Target Region](https://img.shields.io/badge/Region-Dubai%20%7C%20Abu%20Dhabi%20%7C%20UAE-blue)
 ![Last Synchronized](https://img.shields.io/badge/Last%20Updated-2026-12-29-orange)
 
@@ -13,12 +13,12 @@
 
 | Metric | Count | Highlight Disciplines & Levels |
 | :--- | :--- | :--- |
-| **Total Active Opportunities** | **`351`** | Across Dubai, Abu Dhabi, Sharjah & UAE-Remote |
-| 🎓 **Internships** | `45` | Summer, Winter, Off-Cycle, and Co-op placements |
+| **Total Active Opportunities** | **`353`** | Across Dubai, Abu Dhabi, Sharjah & UAE-Remote |
+| 🎓 **Internships** | `46` | Summer, Winter, Off-Cycle, and Co-op placements |
 | 🚀 **Graduate Schemes / Traineeships** | `82` | Structured rotational & graduate cohorts |
-| 💼 **Early Career (0–2 yrs)** | `224` | Junior / Associate entry-level roles |
-| 💻 **Software Engineering** | `110` | Backend, Frontend, Full Stack, Mobile, DevOps, SRE |
-| 🤖 **AI & Data Science** | `157` | Machine Learning, GenAI, Data Analytics |
+| 💼 **Early Career (0–2 yrs)** | `225` | Junior / Associate entry-level roles |
+| 💻 **Software Engineering** | `111` | Backend, Frontend, Full Stack, Mobile, DevOps, SRE |
+| 🤖 **AI & Data Science** | `158` | Machine Learning, GenAI, Data Analytics |
 | 📱 **Product Management (APM)** | `63` | Associate PM, Technical Product Analyst |
 | 📈 **Quantitative Trading** | `21` | Quant Dev, Algo Trading, Financial Engineering |
 
@@ -42,7 +42,7 @@
 | **Kraken** | Software Engineer II - React Native - Consumer Growth | `Early Career (0-2 yrs)` | Software Engineering | United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4490103223) |
 | **ByteDance** | Enterprise Services AI Agent Engineer Graduate (Corporate Service System - Workplace Service) - 2027 Start | `Graduate Program` | AI & Data | Dubai, Dubai, United Arab Emirates | [Apply ↗](https://www.linkedin.com/jobs/view/4475060299) |
 
-👉 **[Browse Full Searchable Directory (351 Roles) in INTERNSHIPS.md →](./INTERNSHIPS.md)**
+👉 **[Browse Full Searchable Directory (353 Roles) in INTERNSHIPS.md →](./INTERNSHIPS.md)**
 
 ---
 
