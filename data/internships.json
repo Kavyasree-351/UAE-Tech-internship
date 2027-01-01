@@ -1,5 +1,14 @@
 [
   {
+    "company": "Crewlia",
+    "title": "Software Engineer, New Grad (Zara) (Remote)",
+    "category": "Early Career (0-2 yrs)",
+    "discipline": "Software Engineering",
+    "location": "United Arab Emirates",
+    "url": "https://www.linkedin.com/jobs/view/4501303108",
+    "date_posted": "2027-01-01"
+  },
+  {
     "company": "Dicetek LLC",
     "title": "Junior Data Analyst – Finance",
     "category": "Early Career (0-2 yrs)",
@@ -186,15 +195,6 @@
     "discipline": "AI & Data",
     "location": "United Arab Emirates",
     "url": "https://www.linkedin.com/jobs/view/4503825236",
-    "date_posted": "2026-12-29"
-  },
-  {
-    "company": "Crewlia",
-    "title": "Software Engineer, New Grad (Zara) (Remote)",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "Software Engineering",
-    "location": "United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4501303108",
     "date_posted": "2026-12-29"
   },
   {
@@ -3022,59 +3022,5 @@
     "location": "United Arab Emirates",
     "url": "https://jobs.lever.co/jobgether/49e2427e-231a-4240-b29a-d299260b0c90",
     "date_posted": "2026-12-03"
-  },
-  {
-    "company": "MedTourEasy Navi Mumbai",
-    "title": "AI Data Analyst Trainee",
-    "category": "Graduate Program",
-    "discipline": "AI & Data",
-    "location": "United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4494534494",
-    "date_posted": "2026-12-02"
-  },
-  {
-    "company": "Kraken",
-    "title": "Software Engineer - Database - Bitnomial",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "AI & Data",
-    "location": "United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4488642332",
-    "date_posted": "2026-12-02"
-  },
-  {
-    "company": "hyreflow.ai",
-    "title": "Data Analytics Engineer Intern",
-    "category": "Internship",
-    "discipline": "AI & Data",
-    "location": "United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4494876252",
-    "date_posted": "2026-12-02"
-  },
-  {
-    "company": "Circles",
-    "title": "Software Engineer II, Front End",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "Software Engineering",
-    "location": "United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4496923589",
-    "date_posted": "2026-12-02"
-  },
-  {
-    "company": "Napco National",
-    "title": "PRODUCT MANAGER",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "Product Management (APM)",
-    "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4495172555",
-    "date_posted": "2026-12-02"
-  },
-  {
-    "company": "Mashreq",
-    "title": "Product Manager, Cards (UAEN Only)",
-    "category": "Early Career (0-2 yrs)",
-    "discipline": "Product Management (APM)",
-    "location": "United Arab Emirates",
-    "url": "https://www.linkedin.com/jobs/view/4482060456",
-    "date_posted": "2026-12-02"
   }
 ]
